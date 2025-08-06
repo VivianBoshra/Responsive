@@ -1,0 +1,867 @@
+* {
+    margin: 0;
+}
+
+
+
+.navbar {
+    background-color: rgb(15, 15, 15);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* align-items: center; */
+    padding: 20px 60px;
+    box-shadow: 0px 8px 8px 0px #00000080;
+
+
+
+}
+
+.navbar>h1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 900px;
+    color: #DEDEDE;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-top: 11px;
+
+
+
+}
+
+h1>span {
+    font-family: 'Sacramento', cursive;
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 30px;
+}
+
+.links ul {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    list-style-type: none;
+    /* margin-right: 99px; */
+}
+
+.links ul a {
+    color: #DEDEDE;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+
+}
+
+.links .btns {
+    display: flex;
+    gap: 26px;
+}
+
+.btns .img {
+    position: relative;
+}
+
+.btns .img::after {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    content: '';
+    width: 12px;
+    height: 12px;
+    background-color: yellow;
+    border-radius: 12px;
+}
+
+.menu {
+    display: none;
+}
+
+
+
+
+.body_under_nav {
+
+
+    width: 100%;
+    background: url(pineapple-removebg-preview.png),
+        linear-gradient(0deg, #070707, #070707),
+        radial-gradient(45.55% 59.5% at 52.43% 91.95%, rgba(255, 255, 255, 0.2) 0%, rgba(0, 0, 0, 0) 100%)
+        /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */
+        ,
+        linear-gradient(180deg, rgba(36, 31, 31, 0.4) 36.34%, rgba(20, 30, 81, 0) 130.33%);
+    /* overflow: hidden; */
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center center;
+    height: 800px;
+
+
+    /* display: flex;
+    justify-content: space-between; */
+
+
+}
+
+.body1 {
+    height: 75%;
+    /* width: 100%; */
+    /* background-color: blue; */
+    display: flex;
+
+
+}
+
+.body1 .p {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 50px;
+
+}
+
+.side {
+    width: 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 30px;
+    position: fixed;
+    right: 0;
+    top: 170px;
+    translate: 60%;
+    width: 110px;
+    height: 180px;
+    background-color: rgba(222, 199, 0, 1);
+    border-radius: 50px;
+}
+
+.side img {
+    width: 29px;
+    height: 29px;
+}
+
+
+
+
+.cardofnav {
+    height: 25%;
+    display: flex;
+
+
+
+}
+
+.card1,
+card2 {
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.card1 img {
+    width: 30%;
+    /* or your desired width */
+    height: auto;
+    /* keeps the real aspect ratio */
+    object-fit: cover;
+
+
+}
+
+.transparent {
+    width: 70%;
+    background-color: rgba(245, 245, 245, 0.3);
+    padding: 30px 90px 40px 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.t_paragraph h2 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 1);
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.t_paragraph p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100px;
+    font-style: Thin;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.5);
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+
+.price_button button {
+    width: 160px;
+    height: 60px;
+    background-color: rgba(222, 199, 0, 1);
+    color: rgba(255, 255, 255, 1);
+    opacity: 1;
+    top: 774px;
+    left: 624px;
+    border-radius: 2px;
+    border-style: none;
+    box-shadow: 0px 6px 6px 0px rgba(0, 0, 0, 0.25);
+
+
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+
+.price_button .price h1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100px;
+    font-style: Medium;
+    color: rgba(255, 255, 255, 1);
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.price h2 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500px;
+    font-style: Medium;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 20px;
+    text-decoration: line-through;
+    color: rgba(222, 222, 222, 1);
+
+
+}
+
+
+.para1 {
+
+    align-self: flex-start;
+
+
+    height: min-content;
+
+}
+
+.para2 {
+    color: white;
+
+    height: min-content;
+    align-self: center;
+}
+
+
+
+.para1 h1,
+h2 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500px;
+    font-style: Medium;
+    font-size: 24px;
+    color: rgba(255, 255, 255, 1);
+    line-height: 100%;
+    letter-spacing: 0%;
+    opacity: 1;
+}
+
+.para1 p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100px;
+    font-style: Thin;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.5);
+    line-height: 100%;
+    letter-spacing: 0%;
+    width: 274px;
+    height: 57px;
+    opacity: 1;
+
+}
+
+
+
+.p .para2 h1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 64px;
+
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+
+
+
+}
+
+.p .para2 span {
+    font-family: 'Sacramento';
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 16px;
+    color: (222, 199, 0, 1);
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(222, 199, 0, 1);
+
+}
+
+.p .para2 p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100px;
+    font-style: Thin;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 0.639);
+
+}
+
+
+.con2 {
+    /* width: 100%; */
+    padding: 100px 100px 100px 10px;
+    background-color: #070707;
+    padding: 20px;
+
+}
+
+.con2 .header {
+    width: 97.5%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.con2 .header h1 {
+    font-family: Roboto;
+    font-weight: 900px;
+    color: rgba(255, 255, 255, 1);
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.more {
+    color: rgba(255, 255, 255, 1);
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-style: thin;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.more img {
+    width: 16.000000000000014px;
+    height: 16.000000000000014px;
+    opacity: 1;
+
+}
+
+.con2 hr {
+
+    width: 97.5%;
+    border: none;
+    height: 3px;
+    background-color: rgba(23, 23, 25, 1);
+    margin: 20px 0;
+
+
+}
+
+.product {
+    width: 380px;
+    height: 600px;
+    background-color: #18181aef;
+
+    display: flex;
+    flex-direction: column;
+
+
+
+
+}
+
+.product img {
+
+    width: 100%;
+    height: 51%;
+    padding: 0;
+
+
+}
+
+.contentofproduct {
+    display: flex;
+    justify-content: space-between;
+}
+
+.contentofproduct h3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 410px;
+    font-style: normal;
+    font-size: 32px;
+    line-height: 1;
+
+    letter-spacing: 0;
+
+
+    color: rgba(255, 255, 255, 0.909);
+    padding: 10px 0px;
+
+
+
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.contentofproduct p {
+
+
+
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100px;
+    /* Thin */
+    font-style: normal;
+    /* use 'italic' if it's italic; 'Thin' is not valid here */
+    font-size: 16px;
+    line-height: 1;
+    /* 100% = 1 */
+    letter-spacing: 0;
+    /* 0% is invalid, just write 0 */
+
+
+
+
+
+    color: rgba(255, 255, 255, 0.711);
+
+}
+
+.textofproduct {
+    height: 36%;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.contentofproduct {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    padding: 20px 30px;
+    gap: 10px;
+
+}
+
+.price_and_button h2 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500px;
+
+    font-style: normal;
+
+    font-size: 25px;
+    line-height: 1;
+
+    letter-spacing: 0;
+
+    color: rgba(255, 255, 255, 1);
+    width: 30px;
+    height: 20px;
+    padding: 10px;
+
+
+}
+
+.price_and_button h3 {
+
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500px;
+
+    font-style: normal;
+
+    font-size: 14px;
+    line-height: 1;
+
+    letter-spacing: 0;
+
+    text-decoration: line-through;
+
+    color: rgba(85, 85, 85, 1);
+
+
+}
+
+.price_and_button {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    /* gap: 15px; */
+    
+}
+
+.plus_minus_button {
+    width: 80px;
+    height: 35px;
+    border: 1px solid white;
+    border-radius: 2px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 3px;
+
+}
+
+.plus_minus_button button {
+    background-color: transparent;
+    color: white;
+    border: none;
+
+}
+
+
+
+.buttonsofproduct {
+    display: flex;
+    flex-direction: row;
+   gap: 35%;
+    
+}
+
+.buttonsofproduct span {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 1);
+
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.buttonsofproduct .btn {
+    width: 80px;
+    height: 35px;
+
+    background-color: rgba(222, 199, 0, 1);
+    color: rgba(255, 255, 255, 1);
+    opacity: 1;
+
+    border-radius: 2px;
+    border-style: none;
+    box-shadow: 0px 6px 6px 0px rgba(0, 0, 0, 0.25);
+
+}
+
+.body2 {
+    width: 100%;
+    display: flex;
+    gap: 40px;
+}
+
+
+
+ @media (max-width: 1600px) {
+
+     .product {
+        width: 300px;
+        height: 400px;
+     
+    }
+    .card1 p{
+    font-size: 10px;
+    }
+    
+    .body2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .contentofproduct
+    {
+        padding: 0;
+    }
+    .contentofproduct p {
+        font-size: 14px;
+    }
+    .plus_minus_button
+    {
+      justify-content: space-around;  
+    width: 70px;
+    height: 30px;
+    }
+
+}
+
+@media (max-width: 1280px) {
+
+     .product {
+        width: 250px;
+        height: 400px;
+     
+    }
+  
+    .card1 p{
+    font-size: 10px;
+    }
+    
+    .body2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .contentofproduct
+    {
+        padding: 0;
+    }
+    .contentofproduct p {
+        font-size: 14px;
+    }
+    .plus_minus_button
+    {
+      justify-content: space-around;  
+    width: 70px;
+    height: 30px;
+    }
+
+}
+
+
+@media (max-width: 1024px)
+{  .side
+    {
+        display: none;
+    }
+
+      .product {
+        width: 300px;
+        height: 350px;
+     
+    }
+    .card1 p{
+    font-size: 10px;
+    }
+    
+    .body2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .contentofproduct
+    {
+        padding: 0;
+    }
+    .contentofproduct p {
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    .side {
+        display: none;
+    }
+
+    .links ul {
+        display: none;
+    }
+
+    .menu {
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        margin-left: 30px;
+
+
+    }
+
+    .p {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .body1 {
+        display: flex;
+    }
+
+    .para1 {
+        display: none;
+    }
+
+    .para2 {
+        width: min-content;
+        height: min-content;
+        margin-right: 100px;
+    }
+
+    .para2 {
+        width: 100px;
+        height: 200px;
+    }
+
+    .card1 {
+        display: none;
+    }
+
+    .product {
+        width: 250px;
+        height: 400px;
+    }
+
+
+    .body2 {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .contentofproduct
+    {
+        padding: 0;
+    }
+    .contentofproduct p {
+        font-size: 12px;
+    }
+    
+
+}
+
+
+
+
+
+@media (max-width: 600px) {
+    .links ul {
+        display: none;
+    }
+
+    .menu {
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        margin-left: 30px;
+
+
+    }
+        .side {
+        display: none;
+    }
+
+    .links ul {
+        display: none;
+    }
+
+    .menu {
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        margin-left: 30px;
+
+
+    }
+
+    .p {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .body1 {
+        display: flex;
+    }
+
+    .para1 {
+        display: none;
+    }
+
+    .para2 {
+        width: min-content;
+        height: min-content;
+        margin-right: 100px;
+    }
+
+    .para2 {
+        width: 100px;
+        height: 200px;
+    }
+
+    .card1 {
+        display: none;
+    }
+
+    .product {
+        width: 250px;
+        height: 400px;
+    }
+
+
+    .body2 {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .contentofproduct
+    {
+        padding: 0;
+    }
+    .contentofproduct p {
+        font-size: 12px;
+    }
+       
+
+} 
+
